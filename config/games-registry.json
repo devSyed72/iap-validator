@@ -51,7 +51,8 @@
         "com.zi.retro.video.market.simulator.5000energy",
         "com.zi.retro.video.market.simulator.10000energy",
         "com.zi.retro.video.market.simulator.removeads",
-        "com.zi.retro.video.market.simulator.specialoffer"
+        "com.zi.retro.video.market.simulator.specialoffer",
+        "com.zi.retro.video.market.simulator.specialoffer1"
       ],
       "settings": {
         "cacheTimeout": 3600000,

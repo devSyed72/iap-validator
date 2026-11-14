@@ -45,6 +45,37 @@
         "allowedIPs": []
       },
       "enabled": true
+    },
+    "fish-frenzy-sort-match-puzzle": {
+      "displayName": "Fish Frenzy: Sort Match Puzzle",
+      "packageName": "com.cd.sea.match.sorting.games",
+      "serviceAccountFile": "play-credentials.json",
+      "apiKeyHash": "$2a$10$yOlBezFFefk3dk7ySSwVlOCQ7.lpAkMX1IFOoDt0UxFHyFY9gR1B6",
+      "validProducts": [
+        "com.cd.sea.match.sorting.games.remove_ads_pack",
+        "com.cd.sea.match.sorting.games.remove_ads_bundle",
+        "com.cd.sea.match.sorting.games.coin_pack_1",
+        "com.cd.sea.match.sorting.games.coin_pack_2",
+        "com.cd.sea.match.sorting.games.coin_pack_3",
+        "com.cd.sea.match.sorting.games.coin_pack_4",
+        "com.cd.sea.match.sorting.games.coin_pack_5",
+        "com.cd.sea.match.sorting.games.coin_pack_6",
+        "com.cd.sea.match.sorting.games.coin_bundle_1",
+        "com.cd.sea.match.sorting.games.coin_bundle_2",
+        "com.cd.sea.match.sorting.games.coin_bundle_3",
+        "com.cd.sea.match.sorting.games.super_bundle",
+        "com.cd.sea.match.sorting.games.ultra_bundle",
+        "com.cd.sea.match.sorting.games.keep_up_offer"
+      ],
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true
     }
   }
 }

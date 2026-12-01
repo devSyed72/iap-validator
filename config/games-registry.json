@@ -61,6 +61,22 @@
         "allowedIPs": []
       },
       "enabled": true
+    },
+    "com-ff-mahjong-tile-pixel-match-puzzle": {
+      "displayName": "com.ff.mahjong.tile.pixel.match.puzzle",
+      "packageName": "com.ff.mahjong.tile.pixel.match.puzzle",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$edr3uSbV86/qt.cfPS1ZEuQhNhkgYiuFoqC32z1ujTX0y6ROHHuH.",
+      "validProducts": []
     }
   }
 }

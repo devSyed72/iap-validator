@@ -115,7 +115,8 @@
       "enabled": true,
       "apiKeyHash": "$2a$10$vPSCJS1tf4hhtRhNMBI4/u.eHA1aF9cTk0.6ZXk6Q6wwAPbAuL5/C",
       "validProducts": [
-        "com.cd.dumpling.streak.sort.jam.puzzle.adfreepass"
+        "com.cd.dumpling.streak.sort.jam.puzzle.adfreepass",
+        "com.cd.dumpling.streak.sort.jam.puzzle.welcomesteamer"
       ]
     }
   }

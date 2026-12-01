@@ -96,7 +96,8 @@
         "com.cd.pair.match.mahjong.puzzle.removeads",
         "com.cd.pair.match.mahjong.puzzle.starterpack",
         "com.cd.pair.match.mahjong.puzzle.gardenpack",
-        "com.cd.pair.match.mahjong.puzzle.masterpack"
+        "com.cd.pair.match.mahjong.puzzle.masterpack",
+        "com.cd.pair.match.mahjong.puzzle.royalchest"
       ]
     }
   }

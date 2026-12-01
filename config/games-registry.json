@@ -76,6 +76,22 @@
         "allowedIPs": []
       },
       "enabled": true
+    },
+    "mahjong-post-card": {
+      "displayName": "Mahjong Post Card",
+      "packageName": "com.cd.pair.match.mahjong.puzzle",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$eoVK301K3GcDLJDEv1Pn0ORjlO2i1B3pD8.OPXYzJLG52vFmoh1fK",
+      "validProducts": []
     }
   }
 }

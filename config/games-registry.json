@@ -76,7 +76,9 @@
       },
       "enabled": true,
       "apiKeyHash": "$2a$10$edr3uSbV86/qt.cfPS1ZEuQhNhkgYiuFoqC32z1ujTX0y6ROHHuH.",
-      "validProducts": []
+      "validProducts": [
+        "com.ff.mahjong.tile.pixel.match.puzzle.specialoffer"
+      ]
     }
   }
 }

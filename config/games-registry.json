@@ -94,7 +94,8 @@
       "validProducts": [
         "com.cd.pair.match.mahjong.puzzle.specialoffer",
         "com.cd.pair.match.mahjong.puzzle.removeads",
-        "com.cd.pair.match.mahjong.puzzle.starterpack"
+        "com.cd.pair.match.mahjong.puzzle.starterpack",
+        "com.cd.pair.match.mahjong.puzzle.gardenpack"
       ]
     }
   }

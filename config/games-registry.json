@@ -121,7 +121,8 @@
         "com.cd.dumpling.streak.sort.jam.puzzle.snackbox",
         "com.cd.dumpling.streak.sort.jam.puzzle.banquetbox",
         "com.cd.dumpling.streak.sort.jam.puzzle.coinsbowl",
-        "com.cd.dumpling.streak.sort.jam.puzzle.coinsbasket"
+        "com.cd.dumpling.streak.sort.jam.puzzle.coinsbasket",
+        "com.cd.dumpling.streak.sort.jam.puzzle.coinssteamer"
       ]
     }
   }

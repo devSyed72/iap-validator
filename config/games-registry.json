@@ -93,7 +93,8 @@
       "apiKeyHash": "$2a$10$eoVK301K3GcDLJDEv1Pn0ORjlO2i1B3pD8.OPXYzJLG52vFmoh1fK",
       "validProducts": [
         "com.cd.pair.match.mahjong.puzzle.specialoffer",
-        "com.cd.pair.match.mahjong.puzzle.removeads"
+        "com.cd.pair.match.mahjong.puzzle.removeads",
+        "com.cd.pair.match.mahjong.puzzle.starterpack"
       ]
     }
   }

@@ -47,7 +47,7 @@ One Cloud Run service handles every game. Per-game data lives in `config/games-r
 
 Two layers:
 
-1. **Client → server** (Unity → Cloud Run). Each game's Unity client sends its own API key and game ID as headers. The server bcrypt-compares the key against `games.<gameId>.apiKeyHash` in `games-registry.json`. Per-game keys = if one game's client is decompiled and the key is leaked, only that game is impacted.
+1. **Client → server** (Unity → Cloud Run). Each game's Unity client sends its own API key and game ID as headers. The server bcrypt-compares the key against `games.<gameId>.apiKeyHash` in `games-registry.json`. Per-game keys = if one game's client is decompiled and the key is leaked, only that game is impacted. A game may also list more keys in `apiKeyHashes` (an array of bcrypt hashes): any of them is accepted, so a new key can be issued for new builds while builds already in players' hands keep the old one. The studio dashboard (Consoles tab) adds these keys and keeps `validProducts` in step with Google Play.
 
 2. **Server → Google Play**. A single Play Console SA, granted **account-level** permissions in Play Console, can validate purchases for *any* app in the same developer account. Its JSON key lives in Secret Manager and is injected as `GOOGLE_PLAY_CREDENTIALS` at runtime.
 

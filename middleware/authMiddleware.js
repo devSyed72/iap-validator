@@ -77,7 +77,13 @@ class AuthMiddleware {
                     });
                 }
 
-                const isValidApiKey = await this.validateApiKey(apiKey, gameConfig.apiKeyHash);
+                // Several keys can be valid at once (apiKeyHash + apiKeyHashes[]): a new key for new builds while
+                // builds already in players' hands keep the old one.
+                const hashes = [gameConfig.apiKeyHash, ...(Array.isArray(gameConfig.apiKeyHashes) ? gameConfig.apiKeyHashes : [])].filter(Boolean);
+                let isValidApiKey = false;
+                for (const h of hashes) {
+                    if (await this.validateApiKey(apiKey, h)) { isValidApiKey = true; break; }
+                }
 
                 if (!isValidApiKey) {
                     console.log(`Invalid API key for game: ${gameId}`);

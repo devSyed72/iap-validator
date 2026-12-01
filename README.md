@@ -8,18 +8,18 @@ Multi-game in-app purchase validation server for Android. One Cloud Run deployme
 
 | Thing | Value |
 |---|---|
-| GCP project | `zi-iap-validator` |
+| GCP project | `cd-iap-validator` |
 | Region | `us-central1` |
 | Cloud Run service | `iap-validator` |
-| Public URL | `https://iap-validator-700115340332.us-central1.run.app` |
-| Source repo | `https://github.com/devSyed72/iap-validator` (auto-deploy from `main`) |
+| Public URL | `https://iap-validator-25mvodwc2a-uc.a.run.app` |
+| Source repo | `https://github.com/devSyed72/iap-validator` (auto-deploy from `cd-account`) |
 | Cloud Build trigger | Auto-created by Cloud Run "Connect repo" |
 | Secret in Secret Manager | `google-play-credentials` (the Play Console SA JSON) |
 | Cloud Run env var | `GOOGLE_PLAY_CREDENTIALS` (sourced from the secret above) |
-| Play Console SA | `zi-iap-validator@zi-iap-validator.iam.gserviceaccount.com` (account-level access) |
+| Play Console SA | the `cd-iap-validator` project service account (account-level access) |
 | Runtime SA | `<PROJECT_NUMBER>-compute@developer.gserviceaccount.com` (default), granted `roles/secretmanager.secretAccessor` on the secret |
 
-Liveness check: `curl https://iap-validator-700115340332.us-central1.run.app/health` should return `{"status":"OK", ...}`.
+Liveness check: `curl https://iap-validator-25mvodwc2a-uc.a.run.app/health` should return `{"status":"OK", ...}`.
 
 ---
 
@@ -47,7 +47,7 @@ One Cloud Run service handles every game. Per-game data lives in `config/games-r
 
 Two layers:
 
-1. **Client → server** (Unity → Cloud Run). Each game's Unity client sends its own API key and game ID as headers. The server bcrypt-compares the key against `games.<gameId>.apiKeyHash` in `games-registry.json`. Per-game keys = if one game's client is decompiled and the key is leaked, only that game is impacted.
+1. **Client → server** (Unity → Cloud Run). Each game's Unity client sends its own API key and game ID as headers. The server bcrypt-compares the key against `games.<gameId>.apiKeyHash` in `games-registry.json`. Per-game keys = if one game's client is decompiled and the key is leaked, only that game is impacted. A game may also list more keys in `apiKeyHashes` (an array of bcrypt hashes): any of them is accepted, so a new key can be issued for new builds while builds already in players' hands keep the old one. The studio dashboard (Consoles tab) adds these keys and keeps `validProducts` in step with Google Play.
 
 2. **Server → Google Play**. A single Play Console SA, granted **account-level** permissions in Play Console, can validate purchases for *any* app in the same developer account. Its JSON key lives in Secret Manager and is injected as `GOOGLE_PLAY_CREDENTIALS` at runtime.
 
@@ -133,7 +133,7 @@ To rotate an existing key, add `--force`.
 In the new game's Unity project, edit `IAPReceiptValidator.cs`:
 
 ```csharp
-private const string CLOUD_RUN_VALIDATION_ENDPOINT = "https://iap-validator-700115340332.us-central1.run.app/api/v1/validate-purchase";
+private const string CLOUD_RUN_VALIDATION_ENDPOINT = "https://iap-validator-25mvodwc2a-uc.a.run.app/api/v1/validate-purchase";
 private const string API_KEY = "<plaintext key from step 3>";
 private const string GAME_ID = "<game-id-slug>";
 ```

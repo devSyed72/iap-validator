@@ -91,7 +91,9 @@
       },
       "enabled": true,
       "apiKeyHash": "$2a$10$eoVK301K3GcDLJDEv1Pn0ORjlO2i1B3pD8.OPXYzJLG52vFmoh1fK",
-      "validProducts": []
+      "validProducts": [
+        "com.cd.pair.match.mahjong.puzzle.specialoffer"
+      ]
     }
   }
 }

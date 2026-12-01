@@ -81,7 +81,8 @@
         "com.ff.mahjong.tile.pixel.match.puzzle.removeads",
         "com.ff.mahjong.tile.pixel.match.puzzle.starterpack",
         "com.ff.mahjong.tile.pixel.match.puzzle.gardenpack",
-        "com.ff.mahjong.tile.pixel.match.puzzle.masterpack"
+        "com.ff.mahjong.tile.pixel.match.puzzle.masterpack",
+        "com.ff.mahjong.tile.pixel.match.puzzle.royalchest"
       ]
     }
   }

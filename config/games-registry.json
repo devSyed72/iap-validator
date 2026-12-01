@@ -99,6 +99,24 @@
         "com.cd.pair.match.mahjong.puzzle.masterpack",
         "com.cd.pair.match.mahjong.puzzle.royalchest"
       ]
+    },
+    "dumpling-sort": {
+      "displayName": "Dumpling Sort",
+      "packageName": "com.cd.dumpling.streak.sort.jam.puzzle",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$vPSCJS1tf4hhtRhNMBI4/u.eHA1aF9cTk0.6ZXk6Q6wwAPbAuL5/C",
+      "validProducts": [
+        "com.cd.dumpling.streak.sort.jam.puzzle.adfreepass"
+      ]
     }
   }
 }

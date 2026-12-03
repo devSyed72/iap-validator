@@ -127,6 +127,22 @@
         "com.cd.dumpling.streak.sort.jam.puzzle.coinsbanquet",
         "com.cd.dumpling.streak.sort.jam.puzzle.luckysteamer"
       ]
+    },
+    "airport-sort-tidy-up-puzzle": {
+      "displayName": "Airport Sort: Tidy Up Puzzle",
+      "packageName": "com.cd.sort.tidy.cozy.puzzle",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$ywSC6K1BdnCfTo/IPA4DgO0p0X2AiSuVnUnt6A4d0GLNzlhFgdyvG",
+      "validProducts": []
     }
   }
 }

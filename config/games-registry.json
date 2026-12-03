@@ -109,6 +109,24 @@
         "com.ff.cozy.foodie.pop.kitten.removeads",
         "com.ff.cozy.foodie.pop.kitten.starter"
       ]
+    },
+    "makeup-organizer-tidy-up-asmr": {
+      "displayName": "Makeup Organizer: Tidy Up ASMR",
+      "packageName": "com.ff.tidy.up.shelf.sort.puzzle",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$pbVCfvlpuUCSvZl6aPTx2.k3cPiky6.4bqofiaYcZ9qvABjdnFZ82",
+      "validProducts": [
+        "com.ff.tidy.up.shelf.sort.puzzle.removeads"
+      ]
     }
   }
 }

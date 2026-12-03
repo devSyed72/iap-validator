@@ -127,6 +127,22 @@
       "validProducts": [
         "com.ff.tidy.up.shelf.sort.puzzle.removeads"
       ]
+    },
+    "kitty-yarn-bubble-shooter-pop": {
+      "displayName": "Kitty Yarn: Bubble Shooter Pop",
+      "packageName": "com.ff.yarn.ball.bubble.pop.games",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$2uXSOOngOWPS90nJGgLHeu9Lx1Znw8z7u35jhOjcp9jmnkiVb0Nyq",
+      "validProducts": []
     }
   }
 }

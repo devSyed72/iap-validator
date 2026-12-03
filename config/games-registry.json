@@ -84,6 +84,22 @@
         "com.ff.mahjong.tile.pixel.match.puzzle.masterpack",
         "com.ff.mahjong.tile.pixel.match.puzzle.royalchest"
       ]
+    },
+    "foodie-pop-cat": {
+      "displayName": "Foodie Pop Cat",
+      "packageName": "com.ff.cozy.foodie.pop.kitten",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$ujc1wuLVg9HcnYv3e1iBc.zXaOGcK5mRSguNylltILFtw8gNs0hDO",
+      "validProducts": []
     }
   }
 }

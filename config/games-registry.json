@@ -99,7 +99,16 @@
       },
       "enabled": true,
       "apiKeyHash": "$2a$10$ujc1wuLVg9HcnYv3e1iBc.zXaOGcK5mRSguNylltILFtw8gNs0hDO",
-      "validProducts": []
+      "validProducts": [
+        "com.ff.cozy.foodie.pop.kitten.gem1",
+        "com.ff.cozy.foodie.pop.kitten.gem2",
+        "com.ff.cozy.foodie.pop.kitten.gem3",
+        "com.ff.cozy.foodie.pop.kitten.gem4",
+        "com.ff.cozy.foodie.pop.kitten.gem5",
+        "com.ff.cozy.foodie.pop.kitten.gem6",
+        "com.ff.cozy.foodie.pop.kitten.removeads",
+        "com.ff.cozy.foodie.pop.kitten.starter"
+      ]
     }
   }
 }

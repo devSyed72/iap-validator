@@ -142,7 +142,23 @@
       },
       "enabled": true,
       "apiKeyHash": "$2a$10$2uXSOOngOWPS90nJGgLHeu9Lx1Znw8z7u35jhOjcp9jmnkiVb0Nyq",
-      "validProducts": []
+      "validProducts": [
+        "com.ff.yarn.ball.bubble.pop.games.10000coins",
+        "com.ff.yarn.ball.bubble.pop.games.1000coins",
+        "com.ff.yarn.ball.bubble.pop.games.100coins",
+        "com.ff.yarn.ball.bubble.pop.games.2500coins",
+        "com.ff.yarn.ball.bubble.pop.games.5000coins",
+        "com.ff.yarn.ball.bubble.pop.games.500coins",
+        "com.ff.yarn.ball.bubble.pop.games.beginnerbundle1",
+        "com.ff.yarn.ball.bubble.pop.games.endlesstreasure1",
+        "com.ff.yarn.ball.bubble.pop.games.endlesstreasure2",
+        "com.ff.yarn.ball.bubble.pop.games.endlesstreasure3",
+        "com.ff.yarn.ball.bubble.pop.games.endlesstreasure4",
+        "com.ff.yarn.ball.bubble.pop.games.endlesstreasure5",
+        "com.ff.yarn.ball.bubble.pop.games.piggybank1",
+        "com.ff.yarn.ball.bubble.pop.games.regularseasonpass",
+        "com.ff.yarn.ball.bubble.pop.games.removeads"
+      ]
     }
   }
 }

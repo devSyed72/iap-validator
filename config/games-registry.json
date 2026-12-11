@@ -159,6 +159,24 @@
         "com.ff.yarn.ball.bubble.pop.games.regularseasonpass",
         "com.ff.yarn.ball.bubble.pop.games.removeads"
       ]
+    },
+    "retro-repair-shop": {
+      "displayName": "Retro Repair Shop",
+      "packageName": "com.ff.unscrew.cozy.tidy.repair",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$XHcBTgYwbVj6kVsB27Baj.9LbxfAz3XwLF721l0SY5BA3uevp7u/K",
+      "validProducts": [
+        "com.ff.unscrew.cozy.tidy.repair.noads"
+      ]
     }
   }
 }

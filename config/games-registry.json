@@ -177,6 +177,42 @@
       "validProducts": [
         "com.ff.unscrew.cozy.tidy.repair.noads"
       ]
+    },
+    "coin-bounce": {
+      "displayName": "Coin Bounce",
+      "packageName": "com.ff.coin.merge.drop.game",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$YC1AW/PK6.V5/uRCuyC11uroybkGik9UvYsGgQX3QPEO/CX3RVgae",
+      "validProducts": [
+        "com.ff.coin.merge.drop.game.bundleelite",
+        "com.ff.coin.merge.drop.game.bundleluxe",
+        "com.ff.coin.merge.drop.game.bundleprestige",
+        "com.ff.coin.merge.drop.game.bundleultimate",
+        "com.ff.coin.merge.drop.game.carddrip",
+        "com.ff.coin.merge.drop.game.cardfountain",
+        "com.ff.coin.merge.drop.game.cardlevy",
+        "com.ff.coin.merge.drop.game.cardlucky",
+        "com.ff.coin.merge.drop.game.cardmidas",
+        "com.ff.coin.merge.drop.game.cardrefinery",
+        "com.ff.coin.merge.drop.game.cardtide",
+        "com.ff.coin.merge.drop.game.noads",
+        "com.ff.coin.merge.drop.game.noadsbundle",
+        "com.ff.coin.merge.drop.game.shards100",
+        "com.ff.coin.merge.drop.game.shards1300",
+        "com.ff.coin.merge.drop.game.shards2500",
+        "com.ff.coin.merge.drop.game.shards325",
+        "com.ff.coin.merge.drop.game.shards5200",
+        "com.ff.coin.merge.drop.game.shards650"
+      ]
     }
   }
 }

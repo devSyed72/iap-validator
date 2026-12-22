@@ -142,7 +142,9 @@
       },
       "enabled": true,
       "apiKeyHash": "$2a$10$ywSC6K1BdnCfTo/IPA4DgO0p0X2AiSuVnUnt6A4d0GLNzlhFgdyvG",
-      "validProducts": []
+      "validProducts": [
+        "com.cd.sort.tidy.cozy.puzzle.noads"
+      ]
     }
   }
 }

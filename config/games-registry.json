@@ -213,6 +213,24 @@
         "com.ff.coin.merge.drop.game.shards5200",
         "com.ff.coin.merge.drop.game.shards650"
       ]
+    },
+    "rage-room-3d-destruction-smash": {
+      "displayName": "Rage Room 3D Destruction Smash",
+      "packageName": "com.ff.smash.hit.demolish.game",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$kV0v0y/xCTxRWjQYDUKQd.4H5sEMGB9N2ctX8uG50qRrez6nCXJLy",
+      "validProducts": [
+        "com.ff.smash.hit.demolish.game.noads"
+      ]
     }
   }
 }

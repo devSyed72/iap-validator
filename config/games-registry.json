@@ -125,7 +125,12 @@
       "enabled": true,
       "apiKeyHash": "$2a$10$pbVCfvlpuUCSvZl6aPTx2.k3cPiky6.4bqofiaYcZ9qvABjdnFZ82",
       "validProducts": [
-        "com.ff.tidy.up.shelf.sort.puzzle.removeads"
+        "com.ff.tidy.up.shelf.sort.puzzle.removeads",
+        "com.ff.tidy.up.shelf.sort.puzzle.allstores",
+        "com.ff.tidy.up.shelf.sort.puzzle.boosters",
+        "com.ff.tidy.up.shelf.sort.puzzle.coins3",
+        "com.ff.tidy.up.shelf.sort.puzzle.coins4",
+        "com.ff.tidy.up.shelf.sort.puzzle.starter"
       ]
     },
     "kitty-yarn-bubble-shooter-pop": {

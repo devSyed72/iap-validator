@@ -145,6 +145,32 @@
       "validProducts": [
         "com.cd.sort.tidy.cozy.puzzle.noads"
       ]
+    },
+    "bad-cat-beam-city-destruction": {
+      "displayName": "Bad Cat Beam: City Destruction",
+      "packageName": "com.cd.bad.cat.hero.city.destruction",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$Gvb5WIicNqjXHHzQhO0XVOuhg1UKMiAPAIqFHawpVvvpSWoaydrHq",
+      "validProducts": [
+        "com.cd.bad.cat.hero.city.destruction.catlover",
+        "com.cd.bad.cat.hero.city.destruction.dusty",
+        "com.cd.bad.cat.hero.city.destruction.litterboxpro",
+        "com.cd.bad.cat.hero.city.destruction.lucky",
+        "com.cd.bad.cat.hero.city.destruction.noads",
+        "com.cd.bad.cat.hero.city.destruction.starter",
+        "com.cd.bad.cat.hero.city.destruction.sunbeam",
+        "com.cd.bad.cat.hero.city.destruction.toasty",
+        "com.cd.bad.cat.hero.city.destruction.xmas"
+      ]
     }
   }
 }

@@ -172,6 +172,40 @@
         "com.cd.bad.cat.hero.city.destruction.xmas",
         "com.cd.bad.cat.hero.city.destruction.tinking"
       ]
+    },
+    "tidy-up-mega-fridge-pantry": {
+      "displayName": "Tidy Up: Mega Fridge & Pantry",
+      "packageName": "com.cd.tidy.up.freezer.pantry",
+      "serviceAccountFile": "play-credentials.json",
+      "settings": {
+        "cacheTimeout": 3600000,
+        "rateLimit": {
+          "requests": 100,
+          "window": 60000
+        },
+        "allowedIPs": []
+      },
+      "enabled": true,
+      "apiKeyHash": "$2a$10$diDHu/D.3QJZbvgAY4oxN.PV/etQB504DP7x4S4lttrloFCpCPZfG",
+      "validProducts": [
+        "com.cd.tidy.up.freezer.pantry.allrooms",
+        "com.cd.tidy.up.freezer.pantry.biggerbag",
+        "com.cd.tidy.up.freezer.pantry.boosters",
+        "com.cd.tidy.up.freezer.pantry.coins1",
+        "com.cd.tidy.up.freezer.pantry.coins2",
+        "com.cd.tidy.up.freezer.pantry.coins3",
+        "com.cd.tidy.up.freezer.pantry.coins4",
+        "com.cd.tidy.up.freezer.pantry.doublecoins",
+        "com.cd.tidy.up.freezer.pantry.gloves",
+        "com.cd.tidy.up.freezer.pantry.helperpack",
+        "com.cd.tidy.up.freezer.pantry.keepupgrades",
+        "com.cd.tidy.up.freezer.pantry.megabundle",
+        "com.cd.tidy.up.freezer.pantry.piggybank",
+        "com.cd.tidy.up.freezer.pantry.propack",
+        "com.cd.tidy.up.freezer.pantry.removeads",
+        "com.cd.tidy.up.freezer.pantry.shelfhelper",
+        "com.cd.tidy.up.freezer.pantry.starter"
+      ]
     }
   }
 }
